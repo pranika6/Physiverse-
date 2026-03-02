@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>PhysiVerse</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>🚀 PhysiVerse Simulation Platform</h1>
+
+    <div class="card">
+        <h2>Projectile Motion</h2>
+        <input type="number" id="velocity" placeholder="Velocity (m/s)">
+        <input type="number" id="angle" placeholder="Angle (degrees)">
+        <button onclick="calculateProjectile()">Calculate Range</button>
+        <p id="projectileResult"></p>
+    </div>
+
+    <div class="card">
+        <h2>Orbital Velocity</h2>
+        <input type="number" id="mass" placeholder="Mass (kg)">
+        <input type="number" id="radius" placeholder="Radius (m)">
+        <button onclick="calculateOrbital()">Calculate Velocity</button>
+        <p id="orbitalResult"></p>
+    </div>
+
+<script src="script.js"></script>
+</body>
+</html>
